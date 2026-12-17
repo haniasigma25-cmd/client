@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "id": "bossclient",
+  "version": "1.0.0",
+  "name": "Boss Client",
+  "description": "Boss Client: czerwono-czarne menu glowne i HUD (FPS + koordynaty).",
+  "authors": ["Boss"],
+  "license": "MIT",
+  "icon": "assets/bossclient/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.bossclient.BossClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.16.0",
+    "minecraft": "~1.21.1",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
