@@ -14,7 +14,8 @@ public final class BossHud {
 
     public static void render(DrawContext ctx, RenderTickCounter tickCounter) {
         MinecraftClient mc = MinecraftClient.getInstance();
-        if (mc.player == null || mc.options.hudHidden || mc.options.debugEnabled) return;
+        if (mc.player == null || mc.options.hudHidden 
+ return;
 
         TextRenderer tr = mc.textRenderer;
         String fps = mc.getCurrentFps() + " FPS";
