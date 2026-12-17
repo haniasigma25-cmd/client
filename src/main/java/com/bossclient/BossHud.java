@@ -14,7 +14,7 @@ public final class BossHud {
 
     public static void render(DrawContext ctx, RenderTickCounter tickCounter) {
         MinecraftClient mc = MinecraftClient.getInstance();
-        if (mc.player == null || mc.options.hudHidden 
+        if (mc.player == null || mc.options.hudHidden if (mc.player == null || mc.options.hudHidden)
  return;
 
         TextRenderer tr = mc.textRenderer;
